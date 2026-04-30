@@ -1,0 +1,1 @@
+{"version":3,"file":"dbconnect.js","sourceRoot":"","sources":["../dbconnect.ts"],"names":[],"mappings":";;;AAAA,4CAA4C;AAE/B,QAAA,IAAI,GAAG,IAAA,oBAAU,EAAC;IAC3B,eAAe,EAAE,EAAE;IACnB,IAAI,EAAE,eAAe;IACrB,IAAI,EAAE,aAAa;IACnB,QAAQ,EAAE,mBAAmB;IAC7B,QAAQ,EAAE,aAAa;CAC1B,CAAC,CAAC"}
